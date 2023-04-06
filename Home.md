@@ -49,7 +49,7 @@ Digini works by:
 
 <a name="how" />
 
-## How Digini Hystrix Accomplish Its Goals?
+## How Digini Accomplish Its Goals?
 
 Digini does this by:
 *
