@@ -15,7 +15,7 @@ Digini is a work in Progress.
 
 #### History of Digini
 
-Digini evolved out of my first GUI experience from a security keypad where I help design the software concept.. The low level part come from the fact, I like thing to be simple, all lower driver do their job without complicated call to multiple to big HAL driver.
+Digini evolved out of my first GUI experience from a security keypad where I help design the software concept.. The low level part come from the fact, I like thing to be simple, all lower driver do their job without complicated call to multiple too big HAL driver.
 
 <a name="purpose" />
 ## What Is Digini For?
@@ -26,6 +26,8 @@ Digini is designed to do the following:
 * Existing library does not contain any configuration. 
 * Using nOS real time OS, (will Add FreeRTOS later, as it is very similar).
 * Provide a wide array of utility to be rapidly running new user application code.
+* All higher level function are design to be independant of the CPU used.
+* All low level driver need to be accessed with same method. thus removing manufacturer HAL and replace by Digini HAL.
 
 <a name="problem" />
 
