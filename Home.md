@@ -29,7 +29,7 @@ Digini is designed to do the following:
 
 <a name="problem" />
 
-## What Problem Does Hystrix Solve?
+## What Problem Does Digini Solve?
 
 Elaborate on what it solve..
 
